@@ -1,0 +1,14 @@
+# Robots.txt - RPP Kokurikuler KBC
+# Izinkan halaman utama, blokir path sensitif
+
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /*.json$
+Disallow: /*.ts$
+Disallow: /*.tsx$
+Disallow: /*.map$
+
+# Sitemap (tidak ada)
+# Sitemap: none
